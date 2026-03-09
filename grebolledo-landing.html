@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>González Rebolledo · Defensoría Fiscal · Auditoría · Contabilidad · PLD · Legal</title>
+  <meta name="description"
+    content="Especialistas en Defensoría Fiscal, Auditoría y Contabilidad Empresarial en Toluca. Más de 20 años de experiencia. Primera consulta sin costo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --almost-black: #0d0608;
+      --dark: #130a0d;
+      --dark2: #1a0d12;
+      --burgundy: #6d1f38;
+      --burgundy2: #8b2a4a;
+      --gold: #c9a55a;
+      --gold2: #e0bd7a;
+      --white: #ffffff;
+      --cream: #f5f0e8;
+      --gray: rgba(255, 255, 255, 0.55);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--almost-black);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.1rem 5%;
+      background: rgba(13, 6, 8, 0.95);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(109, 31, 56, 0.3);
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    .logo em {
+      color: var(--gold);
+      font-style: normal;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      background: var(--burgundy);
+      color: var(--white);
+      border: none;
+      padding: 0.65rem 1.5rem;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.3s;
+      text-decoration: none;
+      border-radius: 2px;
+    }
+
+    .nav-cta:hover {
+      background: var(--burgundy2);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8rem 5% 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 50% 50%, rgba(109, 31, 56, 0.25) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 80% 20%, rgba(201, 165, 90, 0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 0.68rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      padding: 0.4rem 1.2rem;
+      margin-bottom: 2.2rem;
+      border-radius: 100px;
+      animation: fadeUp 0.8s ease both;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3.5rem, 9vw, 7rem);
+      line-height: 0.95;
+      font-weight: 900;
+      margin-bottom: 1.2rem;
+      animation: fadeUp 0.8s 0.1s ease both;
+    }
+
+    .hero h1 .sub-name {
+      display: block;
+      color: var(--white);
+    }
+
+    .hero-tagline {
+      font-size: clamp(0.72rem, 1.5vw, 0.88rem);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 2rem;
+      animation: fadeUp 0.8s 0.2s ease both;
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.75;
+      max-width: 600px;
+      margin: 0 auto 2.8rem;
+      animation: fadeUp 0.8s 0.3s ease both;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      animation: fadeUp 0.8s 0.4s ease both;
+      margin-bottom: 4rem;
+    }
+
+    .btn-primary {
+      background: var(--burgundy);
+      color: var(--white);
+      padding: 1rem 2.2rem;
+      font-weight: 600;
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-radius: 2px;
+    }
+
+    .btn-primary:hover {
+      background: var(--burgundy2);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      padding: 1rem 2.2rem;
+      font-weight: 500;
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 1px solid rgba(201, 165, 90, 0.45);
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-radius: 2px;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    /* Hero stats */
+    .hero-stats-row {
+      display: flex;
+      gap: 3rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      animation: fadeUp 0.8s 0.5s ease both;
+    }
+
+    .hero-stat {
+      text-align: center;
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .hero-stat span {
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.45);
+      margin-top: 0.3rem;
+      display: block;
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--burgundy);
+      padding: 0.9rem 5%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .trust-bar span {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .trust-dot {
+      color: rgba(255, 255, 255, 0.35);
+      font-size: 1rem;
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      padding: 6rem 5%;
+    }
+
+    .section-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.8rem;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .section-title em {
+      color: var(--gold);
+      font-style: normal;
+    }
+
+    .section-sub {
+      color: var(--gray);
+      font-size: 1rem;
+      line-height: 1.75;
+      max-width: 560px;
+    }
+
+    /* ── PILLARS / QUICK SERVICES ── */
+    .pillars {
+      background: var(--dark);
+    }
+
+    .pillars-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .pillars-header .section-sub {
+      margin: 0 auto;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1px;
+      background: rgba(109, 31, 56, 0.2);
+    }
+
+    .pillar {
+      background: var(--dark);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      transition: background 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pillar::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--burgundy);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s;
+    }
+
+    .pillar:hover {
+      background: var(--dark2);
+    }
+
+    .pillar:hover::before {
+      transform: scaleX(1);
+    }
+
+    .pillar-icon {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .pillar-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--white);
+    }
+
+    .pillar-desc {
+      font-size: 0.85rem;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    /* ── SERVICES ── */
+    .services {
+      background: var(--almost-black);
+    }
+
+    .services-header {
+      margin-bottom: 3.5rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--dark);
+      border: 1px solid rgba(109, 31, 56, 0.25);
+      padding: 2.5rem 2rem;
+      transition: all 0.4s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--burgundy), var(--gold));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s;
+    }
+
+    .service-card:hover {
+      background: var(--dark2);
+      border-color: rgba(109, 31, 56, 0.5);
+    }
+
+    .service-card:hover::after {
+      transform: scaleX(1);
+    }
+
+    .svc-icon {
+      width: 50px;
+      height: 50px;
+      border: 1px solid rgba(109, 31, 56, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 1.4rem;
+      transition: border-color 0.3s;
+    }
+
+    .service-card:hover .svc-icon {
+      border-color: var(--burgundy);
+    }
+
+    .svc-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+      color: var(--white);
+    }
+
+    .svc-desc {
+      font-size: 0.88rem;
+      color: var(--gray);
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+
+    .svc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .svc-list li {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.5);
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .svc-list li::before {
+      content: '─';
+      position: absolute;
+      left: 0;
+      color: var(--burgundy);
+      font-size: 0.7rem;
+    }
+
+    .svc-link {
+      font-size: 0.75rem;
+      color: var(--gold);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: gap 0.3s;
+    }
+
+    .svc-link:hover {
+      gap: 0.8rem;
+    }
+
+    /* ── WHY US ── */
+    .why {
+      background: var(--dark);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .why-img {
+      position: relative;
+    }
+
+    .why-img img {
+      width: 100%;
+      height: 560px;
+      object-fit: cover;
+      filter: brightness(0.7) saturate(0.8);
+    }
+
+    .why-img::after {
+      content: '';
+      position: absolute;
+      inset: 16px -16px -16px 16px;
+      border: 1px solid rgba(109, 31, 56, 0.4);
+      z-index: -1;
+    }
+
+    .why-features {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      margin-top: 2.5rem;
+    }
+
+    .why-feat {
+      display: flex;
+      gap: 1.2rem;
+      align-items: flex-start;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .why-feat:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .feat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--burgundy);
+      font-weight: 900;
+      line-height: 1;
+      flex-shrink: 0;
+      opacity: 0.6;
+    }
+
+    .feat-title {
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      font-size: 0.95rem;
+    }
+
+    .feat-desc {
+      font-size: 0.85rem;
+      color: var(--gray);
+      line-height: 1.65;
+    }
+
+    /* ── PROCESS ── */
+    .process {
+      background: var(--almost-black);
+      text-align: center;
+    }
+
+    .process-header {
+      margin-bottom: 4rem;
+    }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      position: relative;
+    }
+
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 34px;
+      left: 12.5%;
+      right: 12.5%;
+      height: 1px;
+      background: rgba(109, 31, 56, 0.4);
+    }
+
+    .process-step {
+      padding: 0 1.5rem;
+    }
+
+    .step-num {
+      width: 68px;
+      height: 68px;
+      border: 1px solid var(--burgundy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--almost-black);
+      position: relative;
+      z-index: 1;
+    }
+
+    .step-title {
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      font-size: 0.92rem;
+    }
+
+    .step-desc {
+      font-size: 0.83rem;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials {
+      background: var(--dark);
+    }
+
+    .test-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .test-card {
+      background: var(--almost-black);
+      border: 1px solid rgba(109, 31, 56, 0.2);
+      padding: 2rem;
+      transition: border-color 0.3s;
+    }
+
+    .test-card:hover {
+      border-color: rgba(109, 31, 56, 0.5);
+    }
+
+    .stars {
+      color: var(--gold);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+      letter-spacing: 3px;
+    }
+
+    .test-text {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.75;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+    }
+
+    .test-author {
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+
+    .test-role {
+      font-size: 0.75rem;
+      color: var(--gold);
+      margin-top: 0.2rem;
+    }
+
+    /* ── CTA STRIP ── */
+    .cta-strip {
+      background: linear-gradient(135deg, var(--burgundy) 0%, #3d0e1e 100%);
+      padding: 4.5rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-strip::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -10%;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: rgba(201, 165, 90, 0.05);
+      pointer-events: none;
+    }
+
+    .cta-strip h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      color: var(--white);
+      font-weight: 900;
+    }
+
+    .cta-strip p {
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--almost-black);
+      padding: 1rem 2.2rem;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      white-space: nowrap;
+      flex-shrink: 0;
+      border-radius: 2px;
+    }
+
+    .btn-gold:hover {
+      background: var(--gold2);
+      transform: translateY(-2px);
+    }
+
+    /* ── CONTACT ── */
+    .contact {
+      background: var(--almost-black);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .contact-info {
+      padding-top: 1rem;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      margin-bottom: 1.8rem;
+    }
+
+    .ci-icon {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      border: 1px solid rgba(109, 31, 56, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .ci-label {
+      font-size: 0.68rem;
+      color: var(--gold);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 0.3rem;
+    }
+
+    .ci-val {
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.8);
+      line-height: 1.5;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 0.5rem;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      padding: 0.85rem 1rem;
+      outline: none;
+      transition: border-color 0.3s;
+      resize: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--burgundy);
+    }
+
+    .field select option {
+      background: var(--dark);
+    }
+
+    .btn-submit {
+      background: var(--burgundy);
+      color: var(--white);
+      padding: 1rem;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      width: 100%;
+      border-radius: 2px;
+    }
+
+    .btn-submit:hover {
+      background: var(--burgundy2);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #070305;
+      padding: 3rem 5% 1.5rem;
+      border-top: 1px solid rgba(109, 31, 56, 0.2);
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    .footer-logo em {
+      color: var(--gold);
+      font-style: normal;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.4);
+      font-size: 0.78rem;
+      text-decoration: none;
+      transition: color 0.3s;
+      letter-spacing: 0.08em;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .copy {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.25);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 0.8rem;
+    }
+
+    .social-links a {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.4);
+      font-size: 0.82rem;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .social-links a:hover {
+      border-color: var(--burgundy);
+      color: var(--white);
+    }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-float {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 200;
+      width: 56px;
+      height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      animation: pulse 2.5s infinite;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      }
+
+      50% {
+        box-shadow: 0 4px 30px rgba(37, 211, 102, 0.7);
+      }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+
+      .why-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-steps {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .process-steps::before {
+        display: none;
+      }
+
+      .test-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      nav .nav-links {
+        display: none;
+      }
+
+      .why-img {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">González <em>Rebolledo</em></div>
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="https://w.app/gonzalez-rebolledo" class="nav-cta" target="_blank">Consulta Gratis →</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">Excelencia en Defensoría Fiscal</div>
+    <h1>González<span class="sub-name">Rebolledo</span></h1>
+    <p class="hero-tagline">Estrategia Legal y Contable de Vanguardia</p>
+    <p class="hero-sub">Protegemos la integridad financiera y legal de su empresa con soluciones de alto nivel.
+      Especialistas certificados en defensoría fiscal, auditorías, cumplimiento y asesoría estratégica.</p>
+    <div class="hero-btns">
+      <a href="#servicios" class="btn-primary">Explorar Servicios</a>
+      <a href="https://w.app/gonzalez-rebolledo" class="btn-outline" target="_blank">💬 Agendar Consulta</a>
+    </div>
+    <div class="hero-stats-row">
+      <div class="hero-stat">
+        <strong>20+</strong>
+        <span>Años de experiencia</span>
+      </div>
+      <div class="hero-stat">
+        <strong>500+</strong>
+        <span>Clientes atendidos</span>
+      </div>
+      <div class="hero-stat">
+        <strong>95%</strong>
+        <span>Éxito en auditorías</span>
+      </div>
+      <div class="hero-stat">
+        <strong>2004</strong>
+        <span>Año de fundación</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <span>Defensoría Fiscal</span>
+    <span class="trust-dot">·</span>
+    <span>SAT · IMSS · INFONAVIT</span>
+    <span class="trust-dot">·</span>
+    <span>Auditoría Fiscal</span>
+    <span class="trust-dot">·</span>
+    <span>Cumplimiento PLD</span>
+    <span class="trust-dot">·</span>
+    <span>Asesoría Legal Corporativa</span>
+  </div>
+
+  <!-- NUESTROS PILARES -->
+  <section class="pillars" id="pilares">
+    <div class="pillars-header">
+      <div class="section-label">Nuestros Pilares</div>
+      <h2 class="section-title">Áreas de <em>especialización</em></h2>
+      <p class="section-sub">Tres pilares fundamentales que conforman nuestra oferta de valor para empresas y personas
+        físicas.</p>
+    </div>
+    <div class="pillars-grid">
+      <div class="pillar">
+        <span class="pillar-icon">⚖️</span>
+        <div class="pillar-title">Defensoría Fiscal</div>
+        <p class="pillar-desc">Representación ante el SAT, juicios de nulidad y amparos fiscales con resultados
+          comprobados.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">📊</span>
+        <div class="pillar-title">Auditoría</div>
+        <p class="pillar-desc">Auditoría financiera, fiscal y de seguridad social. Detección preventiva de riesgos y
+          corrección de desviaciones.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">📋</span>
+        <div class="pillar-title">Contabilidad</div>
+        <p class="pillar-desc">Gestión contable integral, nóminas y cumplimiento total ante el SAT, IMSS e INFONAVIT.
+        </p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">🛡️</span>
+        <div class="pillar-title">PLD</div>
+        <p class="pillar-desc">Programas de prevención de lavado de dinero conforme a la LFPIORPI. Manuales y
+          capacitación.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">🏢</span>
+        <div class="pillar-title">Asesoría Legal</div>
+        <p class="pillar-desc">Consultoría corporativa, contratos mercantiles y protección patrimonial empresarial.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="services-header">
+      <div class="section-label">Lo que hacemos</div>
+      <h2 class="section-title">Servicios <em>especializados</em></h2>
+      <p class="section-sub">Soluciones integrales para empresas y personas físicas que buscan certeza jurídica, fiscal
+        y contable.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="svc-icon">⚖️</div>
+        <div class="svc-title">Defensoría Fiscal</div>
+        <p class="svc-desc">Defensa profesional ante el SAT y tribunales fiscales. Protegemos su patrimonio con
+          estrategia y conocimiento.</p>
+        <ul class="svc-list">
+          <li>Representación ante autoridades fiscales</li>
+          <li>Juicios de nulidad ante el TFJA</li>
+          <li>Amparos fiscales y administrativos</li>
+          <li>Recursos de revocación ante el SAT</li>
+        </ul>
+        <a href="https://w.app/gonzalez-rebolledo" class="svc-link" target="_blank">Solicitar servicio →</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">📊</div>
+        <div class="svc-title">Auditoría Fiscal y Financiera</div>
+        <p class="svc-desc">Revisión integral de su situación contable y fiscal. Detección de riesgos y cumplimiento
+          estratégico.</p>
+        <ul class="svc-list">
+          <li>Auditoría financiera y fiscal</li>
+          <li>Auditoría de seguridad social (IMSS)</li>
+          <li>Diagnóstico de riesgos fiscales</li>
+          <li>Correcciones preventivas ante el SAT</li>
+        </ul>
+        <a href="https://w.app/gonzalez-rebolledo" class="svc-link" target="_blank">Solicitar servicio →</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">📋</div>
+        <div class="svc-title">Contabilidad y Nóminas</div>
+        <p class="svc-desc">Declaraciones fiscales, contabilidad electrónica y administración de nóminas con 100% de
+          cumplimiento.</p>
+        <ul class="svc-list">
+          <li>Declaraciones mensuales y anuales</li>
+          <li>Contabilidad electrónica (SAT)</li>
+          <li>Gestión integral de nóminas</li>
+          <li>Cumplimiento IMSS e INFONAVIT</li>
+        </ul>
+        <a href="https://w.app/gonzalez-rebolledo" class="svc-link" target="_blank">Solicitar servicio →</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🛡️</div>
+        <div class="svc-title">Prevención de Lavado de Dinero (PLD)</div>
+        <p class="svc-desc">Programas de cumplimiento antilavado conforme a la LFPIORPI. Proteja su empresa de
+          sanciones.</p>
+        <ul class="svc-list">
+          <li>Auditoría interna PLD</li>
+          <li>Manuales de cumplimiento</li>
+          <li>Capacitación al personal</li>
+          <li>Reportes a la SHCP y UIF</li>
+        </ul>
+        <a href="https://w.app/gonzalez-rebolledo" class="svc-link" target="_blank">Solicitar servicio →</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🏢</div>
+        <div class="svc-title">Asesoría Legal Corporativa</div>
+        <p class="svc-desc">Constitución de sociedades, contratos y protección patrimonial para empresas de cualquier
+          tamaño.</p>
+        <ul class="svc-list">
+          <li>Constitución de sociedades (SA, SC, SAPI)</li>
+          <li>Contratos mercantiles y corporativos</li>
+          <li>Protección patrimonial</li>
+          <li>Fusiones y adquisiciones</li>
+        </ul>
+        <a href="https://w.app/gonzalez-rebolledo" class="svc-link" target="_blank">Solicitar servicio →</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">💼</div>
+        <div class="svc-title">Consultoría Empresarial</div>
+        <p class="svc-desc">Diagnóstico financiero y planeación fiscal estratégica para impulsar el crecimiento y
+          rentabilidad.</p>
+        <ul class="svc-list">
+          <li>Diagnóstico financiero integral</li>
+          <li>Planeación fiscal estratégica</li>
+          <li>Optimización de estructuras</li>
+          <li>Asesoría en toma de decisiones</li>
+        </ul>
+        <a href="https://w.app/gonzalez-rebolledo" class="svc-link" target="_blank">Solicitar servicio →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ NOSOTROS -->
+  <section class="why" id="nosotros">
+    <div class="why-grid">
+      <div class="why-img">
+        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600&q=80"
+          alt="Equipo González Rebolledo">
+      </div>
+      <div>
+        <div class="section-label">Por qué elegirnos</div>
+        <h2 class="section-title">Compromiso con la <em>integridad</em></h2>
+        <p class="section-sub">Desde 2004, en González Rebolledo combinamos experiencia, ética y resultados comprobados.
+          Cada cliente recibe atención directa con especialistas certificados.</p>
+        <div class="why-features">
+          <div class="why-feat">
+            <span class="feat-num">01</span>
+            <div>
+              <div class="feat-title">Más de 20 años de experiencia</div>
+              <p class="feat-desc">Fundados en 2004, hemos acompañado a más de 500 empresas y personas físicas en sus
+                procesos fiscales, contables y legales en todo México.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <span class="feat-num">02</span>
+            <div>
+              <div class="feat-title">Especialistas certificados</div>
+              <p class="feat-desc">Contadores públicos y abogados con certificaciones vigentes, actualizados
+                permanentemente en reformas fiscales, nuevas regulaciones del SAT y normas internacionales.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <span class="feat-num">03</span>
+            <div>
+              <div class="feat-title">Atención directa y personalizada</div>
+              <p class="feat-desc">Sin call centers ni intermediarios. Usted habla directamente con el profesional que
+                atiende su caso, con respuesta garantizada en menos de 24 horas hábiles.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <span class="feat-num">04</span>
+            <div>
+              <div class="feat-title">Honorarios transparentes</div>
+              <p class="feat-desc">Presupuesto claro desde el primer día, sin costos ocultos. Planes flexibles adaptados
+                a empresas de cualquier tamaño y sector.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="process" id="proceso">
+    <div class="process-header">
+      <div class="section-label">Cómo trabajamos</div>
+      <h2 class="section-title">Proceso <em>claro</em> y efectivo</h2>
+      <p class="section-sub" style="margin:0 auto">Cuatro pasos para que su empresa esté en cumplimiento total y con
+        plena tranquilidad jurídica.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">1</div>
+        <div class="step-title">Consulta inicial</div>
+        <p class="step-desc">Diagnóstico gratuito de su situación fiscal y empresarial. Sin compromiso, con total
+          confidencialidad.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">2</div>
+        <div class="step-title">Diagnóstico detallado</div>
+        <p class="step-desc">Análisis profundo de riesgos, oportunidades de optimización y evaluación de su posición
+          ante el SAT.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">3</div>
+        <div class="step-title">Plan de acción</div>
+        <p class="step-desc">Propuesta personalizada con estrategia, plazos claros, entregables definidos y honorarios
+          transparentes.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">4</div>
+        <div class="step-title">Ejecución y seguimiento</div>
+        <p class="step-desc">Implementación profesional con reportes periódicos, comunicación constante y resultados
+          medibles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="testimonials">
+    <div class="test-header">
+      <div class="section-label">Testimonios</div>
+      <h2 class="section-title">Lo que dicen <em>nuestros clientes</em></h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"González Rebolledo nos defendió exitosamente ante el SAT en una revisión de gabinete. Su
+          conocimiento técnico y estrategia fueron clave para resolver el caso en tiempo récord."</p>
+        <div class="test-author">Carlos M.</div>
+        <div class="test-role">Director General · Empresa de Construcción</div>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"Llevamos más de 6 años con ellos para nuestra nómina y contabilidad. Siempre puntuales,
+          siempre disponibles. El servicio es impecable y la tranquilidad que nos dan no tiene precio."</p>
+        <div class="test-author">María G.</div>
+        <div class="test-role">Socia · Consultora de RRHH</div>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"Su programa de cumplimiento PLD nos permitió operar con total tranquilidad. Explican todo
+          de forma clara y responden cualquier duda de inmediato. Altamente recomendados."</p>
+        <div class="test-author">Roberto L.</div>
+        <div class="test-role">Administrador · Inmobiliaria Regional</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="cta-strip">
+    <div>
+      <h2>¿Lista su empresa para estar en orden?</h2>
+      <p>Primera consulta sin costo · Respuesta en menos de 24 horas</p>
+    </div>
+    <a href="https://w.app/gonzalez-rebolledo" class="btn-gold" target="_blank">💬 Agenda tu consulta ahora</a>
+  </div>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="contact-grid">
+      <div>
+        <div class="section-label">Contáctenos</div>
+        <h2 class="section-title">Hablemos de <em>su empresa</em></h2>
+        <p class="section-sub" style="margin-bottom:2.5rem">Estamos en Toluca, Estado de México. Atendemos clientes de
+          todo el país de forma presencial y en línea.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <div class="ci-label">Oficina</div>
+              <div class="ci-val">Calle Gloria 153, Colonia Unidad Victoria<br>C.P. 50190, Toluca, Estado de México
+              </div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <div class="ci-label">Teléfonos</div>
+              <div class="ci-val">722 238 4949 &nbsp;|&nbsp; 722 914 4822</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">✉️</div>
+            <div>
+              <div class="ci-label">Correo</div>
+              <div class="ci-val">contacto@gonzalezrebolledo.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">🕐</div>
+            <div>
+              <div class="ci-label">Horario</div>
+              <div class="ci-val">Lunes a Viernes: 9:00 AM – 6:00 PM</div>
+            </div>
+          </div>
+        </div>
+        <a href="https://w.app/gonzalez-rebolledo" class="btn-primary" target="_blank"
+          style="margin-top:1rem;display:inline-flex">💬 Escribir por WhatsApp</a>
+      </div>
+      <div>
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="field">
+              <label>Nombre completo</label>
+              <input type="text" placeholder="Ej. Juan García">
+            </div>
+            <div class="field">
+              <label>Empresa</label>
+              <input type="text" placeholder="Nombre de su empresa">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label>Correo electrónico</label>
+              <input type="email" placeholder="correo@empresa.com">
+            </div>
+            <div class="field">
+              <label>Teléfono / WhatsApp</label>
+              <input type="tel" placeholder="722 000 0000">
+            </div>
+          </div>
+          <div class="field">
+            <label>Servicio de interés</label>
+            <select>
+              <option value="">— Seleccione un servicio —</option>
+              <option>Defensoría Fiscal</option>
+              <option>Auditoría Fiscal y Financiera</option>
+              <option>Contabilidad y Nóminas</option>
+              <option>Prevención de Lavado de Dinero (PLD)</option>
+              <option>Asesoría Legal Corporativa</option>
+              <option>Consultoría Empresarial</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Describa su situación</label>
+            <textarea rows="4" placeholder="Cuéntenos brevemente qué necesita resolver..."></textarea>
+          </div>
+          <button class="btn-submit"
+            onclick="alert('Gracias por su mensaje. Nos pondremos en contacto en menos de 24 horas.')">Enviar consulta
+            →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-logo">González <em>Rebolledo</em></div>
+      <nav class="footer-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://grebolledo-platform-gr.firebaseapp.com/blog/" target="_blank">Blog</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p class="copy">© 2025 González Rebolledo · Auditoría · Fiscal · PLD · Legal · Toluca, México</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/" target="_blank">📷</a>
+        <a href="https://www.facebook.com/" target="_blank">f</a>
+        <a href="https://x.com/" target="_blank">✕</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://w.app/gonzalez-rebolledo" class="wa-float" target="_blank" title="Escríbenos por WhatsApp">💬</a>
+
+</body>
+
+</html>
